@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "LeadApp",
+    "slug": "lead-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.leadapp"
+    },
+    "android": {
+      "package": "com.leadapp"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
